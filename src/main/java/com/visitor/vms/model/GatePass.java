@@ -20,6 +20,13 @@ public class GatePass {
     private LocalDateTime entryTime;
     private LocalDateTime exitTime;
 
+    // ✅ Overstay
+    private LocalDateTime expectedExitTime;
+
+    // ✅ NEW: Validity (1 day)
+    private LocalDateTime validFrom;
+    private LocalDateTime validTill;
+
     // Getters & Setters
 
     public Long getId() { return id; }
@@ -44,4 +51,13 @@ public class GatePass {
 
     public LocalDateTime getExitTime() { return exitTime; }
     public void setExitTime(LocalDateTime exitTime) { this.exitTime = exitTime; }
+
+    public LocalDateTime getExpectedExitTime() { return expectedExitTime; }
+    public void setExpectedExitTime(LocalDateTime expectedExitTime) { this.expectedExitTime = expectedExitTime; }
+
+    public LocalDateTime getValidFrom() { return validFrom; }
+    public void setValidFrom(LocalDateTime validFrom) { this.validFrom = validFrom; }
+
+    public LocalDateTime getValidTill() { return validTill; }
+    public void setValidTill(LocalDateTime validTill) { this.validTill = validTill; }
 }
